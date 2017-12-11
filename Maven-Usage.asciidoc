@@ -1,5 +1,3 @@
-= *Maven Usage*
-
 Copy the following to your maven file:
 
 [source,html]
