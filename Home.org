@@ -1,0 +1,8 @@
+* *Main*
+This is the main page of the murAPI wiki page, to navigate use the side panel or look below.
+** *Navigation*
+*** Site Nav
+- [[https://commonly.github.io/doc/murapi/][JavaDoc]]
+- [[https://github.com/Commonly/Staff][Source]]
+- [[https://www.spigotmc.org/resources/staff-%C2%BB-utilities-more.43580/][Spigot Resource]]
+*** Wiki Nav
