@@ -6,3 +6,4 @@ This is the main page of the murAPI wiki page, to navigate use the side panel or
 - [[https://github.com/Commonly/murAPI][Source]]
 - [[https://www.spigotmc.org/resources/murapi.32116//][Spigot Resource]]
 *** Wiki Nav
+- [[https://github.com/Commonly/murAPI/wiki/Maven-Usage][Maven Usage]]
