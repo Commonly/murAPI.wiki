@@ -11,7 +11,7 @@ Copy the following to your maven file:
         <dependency>
             <groupId>me.jdog.murapi</groupId>
             <artifactId>mur-api</artifactId>
-            <version>1.0.0</version>
+            <version>1.1.0</version>
             <scope>provided</scope>
         </dependency>
     </dependencies>
